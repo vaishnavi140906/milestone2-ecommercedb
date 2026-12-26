@@ -1,0 +1,121 @@
+[{
+  "_id": {
+    "$oid": "6b1809cf2687a0002e8156db"
+  },
+  "customerId": 101,
+  "name": "Rahul Kumar",
+  "email": "rahul@gmail.com",
+  "city": "Chennai"
+},
+{
+  "_id": {
+    "$oid": "6b1809cf2687a0002e8156dc"
+  },
+  "customerId": 102,
+  "name": "Priya Sharma",
+  "email": "priya@gmail.com",
+  "city": "Bangalore"
+},
+{
+  "_id": {
+    "$oid": "6b1809cf2687a0002e8156dd"
+  },
+  "customerId": 103,
+  "name": "Arun Raj",
+  "email": "arun@gmail.com",
+  "city": "Hyderabad"
+},
+{
+  "_id": {
+    "$oid": "6b1809cf2687a0002e8156de"
+  },
+  "customerId": 104,
+  "name": "Sneha Devi",
+  "email": "sneha@gmail.com",
+  "city": "Chennai"
+},
+{
+  "_id": {
+    "$oid": "6b1809cf2687a0002e8156df"
+  },
+  "customerId": 105,
+  "name": "Karthik Kumar",
+  "email": "karthik@gmail.com",
+  "city": "Coimbatore"
+},
+{
+  "_id": {
+    "$oid": "6b18117f2687a0002e8156e0"
+  },
+  "customerId": 106,
+  "name": "Murali",
+  "email": "murali@gmail.com",
+  "city": "Chennai"
+},
+{
+  "_id": {
+    "$oid": "6b18117f2687a0002e8156e1"
+  },
+  "customerId": 107,
+  "name": "Sumathi",
+  "email": "sumathi@gmail.com",
+  "city": "Bangalore"
+},
+{
+  "_id": {
+    "$oid": "6b18117f2687a0002e8156e2"
+  },
+  "customerId": 108,
+  "name": "Radha Krishnan",
+  "email": "radhakrisha@gmail.com",
+  "city": "Hyderabad"
+},
+{
+  "_id": {
+    "$oid": "6b18117f2687a0002e8156e3"
+  },
+  "customerId": 109,
+  "name": "Alamelu",
+  "email": "alamelu@gmail.com",
+  "city": "Trichy"
+},
+{
+  "_id": {
+    "$oid": "6b1ad6ed4e6bc12ed8a103e2"
+  },
+  "customerId": 110,
+  "name": "Shiv",
+  "email": "shiv@gmail.com",
+  "city": "Madurai",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ad7124e6bc12ed8a103e3"
+  },
+  "customerId": 111,
+  "name": "Sharanya",
+  "email": "sharanya@gmail.com",
+  "city": "Mumbai",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ad8824e6bc12ed8a103e4"
+  },
+  "customerId": 112,
+  "name": "Vyom",
+  "email": "vyom@gmail.com",
+  "city": "Kolkata",
+  "__v": 0
+},
+{
+  "_id": {
+    "$oid": "6b1ad9c04e6bc12ed8a103e5"
+  },
+  "customerId": 113,
+  "name": "Sameer",
+  "email": "sameer@gmail.com",
+  "city": "Kolkata",
+  "__v": 0
+}]

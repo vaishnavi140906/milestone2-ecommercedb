@@ -1,0 +1,144 @@
+[{
+  "_id": {
+    "$oid": "6b180a54c6ef0b5ec0090946"
+  },
+  "productId": 201,
+  "productName": "Laptop",
+  "category": "Electronics",
+  "price": 60000,
+  "description": "A high-performance laptop suitable for programming, office work, multitasking, and entertainment.\n"
+},
+{
+  "_id": {
+    "$oid": "6b180a54c6ef0b5ec0090947"
+  },
+  "productId": 202,
+  "productName": "Smartphone",
+  "category": "Electronics",
+  "price": 25000,
+  "description": "A modern smartphone with a clear display, powerful performance, and useful features for everyday communication."
+},
+{
+  "_id": {
+    "$oid": "6b180a54c6ef0b5ec0090948"
+  },
+  "productId": 203,
+  "productName": "Office Chair",
+  "category": "Furniture",
+  "price": 7500,
+  "description": "A comfortable office chair with ergonomic support, designed for long working and study hours."
+},
+{
+  "_id": {
+    "$oid": "6b180a54c6ef0b5ec0090949"
+  },
+  "productId": 204,
+  "productName": "Wireless Mouse",
+  "category": "Accessories",
+  "price": 2000,
+  "description": "A compact wireless mouse that provides smooth navigation and convenient control without cables."
+},
+{
+  "_id": {
+    "$oid": "6b180a54c6ef0b5ec009094a"
+  },
+  "productId": 205,
+  "productName": "Headphones",
+  "category": "Accessories",
+  "price": 3000,
+  "description": "High-quality headphones that deliver clear audio and an immersive listening experience."
+},
+{
+  "_id": {
+    "$oid": "6b181267c6ef0b5ec009094b"
+  },
+  "productId": 206,
+  "productName": "Computer",
+  "category": "Electronics",
+  "price": 65000,
+  "description": "A reliable computer designed for daily tasks, professional work, learning, and multitasking."
+},
+{
+  "_id": {
+    "$oid": "6b181267c6ef0b5ec009094c"
+  },
+  "productId": 207,
+  "productName": "TV",
+  "category": "Electronics",
+  "price": 10000,
+  "description": "A smart television with a vibrant display, offering an enjoyable experience for movies, shows, and entertainment."
+},
+{
+  "_id": {
+    "$oid": "6b181267c6ef0b5ec009094d"
+  },
+  "productId": 208,
+  "productName": "Sofa",
+  "category": "Furniture",
+  "price": 8500,
+  "description": "A stylish and comfortable sofa designed to enhance your living room and provide relaxing seating."
+},
+{
+  "_id": {
+    "$oid": "6b181267c6ef0b5ec009094e"
+  },
+  "productId": 209,
+  "productName": "Hearpods",
+  "category": "Accessories",
+  "price": 2000,
+  "description": "Lightweight wireless earpods that provide clear sound and convenient listening on the go."
+},
+{
+  "_id": {
+    "$oid": "6b181267c6ef0b5ec009094f"
+  },
+  "productId": 210,
+  "productName": "Charger",
+  "category": "Accessories",
+  "price": 1000,
+  "description": "A compact and efficient charger designed to provide reliable power to compatible electronic devices."
+},
+{
+  "_id": {
+    "$oid": "6b1adbf04e6bc12ed8a103e9"
+  },
+  "productId": 211,
+  "productName": "Fridge",
+  "category": "Furniture",
+  "price": 3000,
+  "__v": 0,
+  "description": "A spacious refrigerator designed to keep food and beverages fresh with efficient cooling."
+},
+{
+  "_id": {
+    "$oid": "6b1adc4f4e6bc12ed8a103ea"
+  },
+  "productId": 212,
+  "productName": "Tablet",
+  "category": "Electronics",
+  "price": 5000,
+  "__v": 0,
+  "description": "A portable tablet with a touchscreen display, suitable for reading, studying, browsing, and entertainment."
+},
+{
+  "_id": {
+    "$oid": "6b1adca34e6bc12ed8a103eb"
+  },
+  "productId": 213,
+  "productName": "Watches",
+  "category": "Accessories",
+  "price": 2000,
+  "__v": 0,
+  "description": "A stylish watch designed to complement everyday outfits while helping you keep track of time."
+},
+{
+  "_id": {
+    "$oid": "6b201c30f4db5096891ad4e8"
+  },
+  "productId": 214,
+  "productName": "Wireless Keyboard",
+  "category": "Electronics",
+  "price": 14999,
+  "description": "Wireless keyboard with comfortable keys and compact design",
+  "__v": 0
+}]
