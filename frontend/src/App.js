@@ -20,9 +20,7 @@ import {
 } from "./services/ProductService";
 
 import {
-  addCustomer,
-  getCustomers,
-  getCustomerById
+  getCustomers
 } from "./services/CustomerService";
 
 function Store() {
